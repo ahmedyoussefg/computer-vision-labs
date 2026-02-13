@@ -1,0 +1,71 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data files (large datasets should not be committed)
+*.mov
+*.mp4
+*.avi
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+*.pkl
+*.pth
+*.pt
+
+# Model weights
+runs/
+weights/
+yolo*.pt
+rtdetr*.pt
+
+# Outputs
+output/
+results/
+*.log
